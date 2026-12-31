@@ -3,7 +3,7 @@
 Primera versión para Android de [PokeLauncher](https://github.com/vprxject/pokelauncher),
 de V Project. Licencia GPL-3.0, igual que el original.
 
-**Todavía no se ha compilado ni probado en un celular.** Solo la lógica de juegos y copias
+**Compila en GitHub, pero todavía no se ha probado en un celular.** Solo la lógica de juegos y copias
 tiene pruebas (`sh tests/run.sh`).
 
 ## Qué hace
